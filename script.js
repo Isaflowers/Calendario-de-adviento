@@ -19,28 +19,28 @@
     // Cada posición corresponde a un día: la primera al día 1, la segunda al día 2, etc.
     const titles = [
       
-    "sorpresa",  // DÍA 1
-    "sorpresa", // DÍA 2
-    "sorpresa",// DÍA 3
-    "sorpresa",// DÍA 4
-    "sorpresa",// DÍA 5
-    "sorpresa",// DÍA 6
-    "sorpresa",// DÍA 7
-    "sorpresa",// DÍA 8
-    "Fondos de pantalla para celular",// DÍA 9
-    "Separadores de libros",// DÍA 10
-    "Tarjetas navideñas",// DÍA 11
-    "póster de Isa", // DÍA 12
-   "Caja de regalo", // DÍA 13
-    "Colorear", // DÍA 14
-    "rompecabezas", // DÍA 15
-    "Adornos navideños", // DÍA 16
-    "Istagram", // DÍA 17
-    "personalidad",// DÍA 18
-    "test Isa", // DÍA 19
-    "sopaDeLetras", // DÍA 20
-    "Sliders", // DÍA 21
-    "Descubre el mensaje" // DÍA 22
+"Fondos de pantalla para celular", // DÍA 1
+"personalidad", // DÍA 2
+"sorpresa", // DÍA 3
+"Separadores de libros", // DÍA 4
+"sorpresa", // DÍA 5
+"test Isa", // DÍA 6
+"Tarjetas navideñas", // DÍA 7
+"sorpresa", // DÍA 8
+"póster de Isa", // DÍA 9
+"sopaDeLetras", // DÍA 10
+"sorpresa", // DÍA 11
+"Caja de regalo", // DÍA 12
+"sorpresa", // DÍA 13
+"Sliders", // DÍA 14
+"Colorear", // DÍA 15
+"sorpresa", // DÍA 16
+"Adornos navideños", // DÍA 17
+"Descubre el mensaje", // DÍA 18
+"sorpresa", // DÍA 19
+"Istagram", // DÍA 20
+"sorpresa", // DÍA 21
+"rompecabezas" // DÍA 22
    
       
 //  "Test «¿A qué personaje de Isa te pareces?»",  "Separadores de libros",  "Póster de Isa",  "Bingo IsaFlowers",    "Adornos navideños",
@@ -3266,7 +3266,7 @@ function mostrarSorpresaDuendes() {
 
     Swal.fire({
 
-        imageUrl: "Img/s4.png",
+        imageUrl: "Img/rg1.jpeg",
         imageAlt: "¡Ups! Los duendes se robaron el regalo",
 
         showConfirmButton: false,
@@ -3301,7 +3301,7 @@ function renderAgradecimiento() {
 
         title: "¡Gracias por estos 24 días! 🎄",
 
-        imageUrl: "Img/s2.png",
+        imageUrl: "Img/fn1.jpg",
         imageAlt: "Gracias por acompañarnos en IsaFlowers",
 
         imageWidth: "100%",
@@ -3489,7 +3489,7 @@ $("tarjetas-galeria").hidden = true;
          iniciarDescubreMensaje();
 
     
-     } else if (mode !== "admin" && [1, 2, 3, 4,5,6,7,8].includes(day)) {
+     } else if (mode !== "admin" && [3, 5, 8, 11, 13, 16, 19, 21].includes(day)) {
     mostrarSorpresaDuendes();
     return;
 
