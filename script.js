@@ -3404,7 +3404,7 @@ function renderAgradecimiento() {
         // Comprueba si la puerta está disponible.
         if(mode !== "admin" && !isDoorAvailable(day)){
             Swal.fire({
-                title: "¡Todavía no, preciosa! ♡",
+                title: "Guarda la emoción, falta poquito. ♡ ♡",
                 html: `
                     <div class="calendar-alert-kicker">A LITTLE CHRISTMAS MAGIC</div>
                     <div class="calendar-alert-gift" aria-hidden="true">🎁</div>
