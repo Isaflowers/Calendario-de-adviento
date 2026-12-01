@@ -11,7 +11,7 @@
       cumulativeAvailability: true, // Los días publicados permanecen disponibles.
       lockedMessage: "¡Ups! Esta sorpresa todavía no está disponible. 💗", // Mensaje para los días bloqueados.
 
-      testMode: true, // Activa la simulación manual de fechas.
+      testMode: false, // Activa la simulación manual de fechas.
       testDate: "2026-12-26" // Fecha simulada para realizar pruebas.
   };
 
