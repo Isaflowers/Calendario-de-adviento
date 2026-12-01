@@ -256,7 +256,7 @@ const RESULTADOS_PERSONALIDAD = {
 
     isabela: {
         nombre: "Isabela Madrigal",
-        imagen: "Img/isabela.Jpg",
+        imagen: "Img/isabela.jpg",
         titulo: "¡Todo en su lugar, Isabela!",
         descripcion: "Tu descripción...",
         frase: "No estaba en mis planes, pero quedó bonito."
@@ -394,6 +394,33 @@ const PREGUNTAS_QUIZ_ISA = [
     // Función auxiliar abreviada para localizar elementos HTML mediante su ID.
     // Recibe un identificador y devuelve el elemento correspondiente del documento.
     const $=id=>document.getElementById(id);
+
+    // Carga bajo demanda la librería que convierte el certificado en una imagen PNG.
+    // Se conserva la promesa para evitar insertar el mismo script varias veces.
+    let htmlToImageLoader;
+    function cargarHtmlToImage() {
+      if (window.htmlToImage?.toPng) {
+        return Promise.resolve(window.htmlToImage);
+      }
+
+      if (!htmlToImageLoader) {
+        htmlToImageLoader = new Promise((resolve, reject) => {
+          const script = document.createElement("script");
+          script.src = "https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.min.js";
+          script.onload = () => {
+            if (window.htmlToImage?.toPng) {
+              resolve(window.htmlToImage);
+            } else {
+              reject(new Error("La librería de imágenes se cargó sin exponer htmlToImage."));
+            }
+          };
+          script.onerror = () => reject(new Error("No se pudo cargar html-to-image desde jsDelivr."));
+          document.head.appendChild(script);
+        });
+      }
+
+      return htmlToImageLoader;
+    }
 
     // Variables que mantienen el estado actual de la aplicación.
     let records=[], ready=false, mode="visitor", currentDay=1, previousFocus=null;
@@ -870,10 +897,10 @@ $("fondos-galeria").hidden = true;
       // Descargar certificado.
       descargar.addEventListener("click", async function() {
           try {
-              await cargarHtmlToImage();
+              const imageExporter = await cargarHtmlToImage();
               await document.fonts.ready;
 
-              const imagenPNG = await htmlToImage.toPng(certificado, {
+              const imagenPNG = await imageExporter.toPng(certificado, {
                   pixelRatio: 2,
                   cacheBust: true
               });
