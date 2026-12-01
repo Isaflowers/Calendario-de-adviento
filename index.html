@@ -1,0 +1,257 @@
+
+<!doctype html> <!-- Indica que el documento utiliza HTML5. -->
+<html lang="es"> <!-- Abre el documento HTML e indica que su idioma principal es español. -->
+<head> <!-- Abre la sección de configuración del documento. -->
+    <meta charset="UTF-8"> <!-- Define la codificación de caracteres del documento. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Configura la visualización adaptable a diferentes tamaños de pantalla. -->
+    <title>IsaFlowers Christmas Calendar</title> <!-- Define el título de la pestaña del navegador. -->
+    <link rel="stylesheet" href="styles.css"> <!-- Conexión con la hoja de estilos CSS. -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js" defer></script> <!-- Conexión con el archivo JavaScript. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Prepara la conexión con Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!-- Prepara la conexión con el servidor donde se alojan las fuentes. -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght,SOFT,WONK@9..144,500,50,1;9..144,600,50,1;9..144,700,50,1&amp;display=swap" rel="stylesheet"> <!-- Importa las fuentes DM Sans y Fraunces. -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script> <!-- Carga Lucide, biblioteca utilizada para generar los iconos. -->
+</head> <!-- Cierra la sección de configuración del documento. -->
+<body> <!-- Abre el cuerpo del documento: aquí comienza el contenido de la página. -->
+    <header class="site-header canva-header"> <!-- Encabezado superior del calendario. -->
+      <a class="brand canva-link" href="#inicio" aria-label="IsaFlowers, volver al inicio">
+  <img
+    src="img/LogoT.png"
+    alt="IsaFlowers Universe"
+    class="footer-logo"
+  >
+</a> <!-- Nombre del sitio; al hacer clic, lleva a la sección con id="inicio". -->
+        <span class="header-note canva-text">Una Navidad en el universo de Isa ✦</span> <!-- Texto complementario que aparece en el encabezado. -->
+    </header> <!-- Cierra el encabezado. -->
+    <main> <!-- Agrupa el contenido principal de la página. -->
+        <section class="hero canva-section" id="inicio" aria-labelledby="hero-title"> <!-- Sección principal o portada del calendario. -->
+            <div class="hero-copy"> <!-- Agrupa los textos de presentación de la portada. -->
+                <span class="eyebrow canva-tag">✦ Edición navideña · Isa Garcés ✦</span> <!-- Pequeña etiqueta decorativa sobre el título. -->
+                <h1 id="hero-title">IsaFlowers <em>Christmas Calendar</em></h1> <!-- Título principal de la portada. -->
+                <p class="subtitle canva-text">24 días, 24 sorpresas</p> <!-- Subtítulo de la portada. -->
+                <p class="intro canva-text">¡Bienvenidxs a una Navidad hecha para florecer juntxs! Cada día de diciembre es una pequeña puerta a la magia, el cariño y las sorpresas inspiradas en el universo de Isa. 🎀</p> <!-- Texto introductorio del calendario. -->
+                <a class="primary-button canva-button" href="#calendario">Abrir el calendario <i data-lucide="arrow-down-right" aria-hidden="true"></i></a> <!-- Enlace que lleva a la sección del calendario. -->
+            </div> <!-- Cierra el bloque de textos de la portada. -->
+
+
+            <div class="hero-art" aria-label="Espacio para fotografía de Isa"> <!-- Zona visual de la portada: contiene la fotografía y los adornos. -->
+                <div class="halo" aria-hidden="true"></div> <!-- Elemento decorativo de fondo. -->
+                <span class="ornament one" aria-hidden="true">🎀</span> <!-- Adorno navideño decorativo. -->
+                <span class="ornament two" aria-hidden="true">❄️</span> <!-- Adorno navideño decorativo. -->
+                <span class="ornament three" aria-hidden="true">🎄</span> <!-- Adorno navideño decorativo. -->
+                <span class="ornament four" aria-hidden="true">🍬</span> <!-- Adorno navideño decorativo. -->
+                <span class="spark a" aria-hidden="true">✦</span> <!-- Destello decorativo. -->
+                <span class="spark b" aria-hidden="true">✧</span> <!-- Destello decorativo. -->
+                <span class="spark c" aria-hidden="true">✦</span> <!-- Destello decorativo. -->
+               <div class="photo-frame canva-card xmas-scene-frame">
+                 <div class="photo-slot canva-image" aria-label="Escena navideña con arbolito y muñeco de nieve">
+                   <div class="xmas-scene">
+                     <div class="snow-layer" aria-hidden="true"></div>
+
+                    <!--  Arbolito navideño -->
+                     <div class="xmas-tree" aria-hidden="true">
+                       <span class="star">✦</span>
+                       <div class="tree-tier t1"></div>
+                       <div class="tree-tier t2"></div>
+                       <div class="tree-tier t3"></div>
+                       <div class="tree-trunk"></div>
+                     </div>
+
+                   <!--  Muñeco de nieve -->
+                     <div class="snowman" aria-hidden="true">
+                       <div class="hat"></div>
+                       <div class="head">
+                         <span class="eye left"></span>
+                         <span class="eye right"></span>
+                         <span class="nose"></span>
+                       </div>
+                       <div class="scarf"></div>
+                       <div class="body">
+                         <span class="button b1"></span>
+                         <span class="button b2"></span>
+                       </div>
+                     </div>
+
+                    <!--  Base de nieve -->
+                     <div class="snow-ground" aria-hidden="true"></div>
+                   </div>
+                 </div>
+                 <div class="frame-caption canva-text">de fans para fans · universo Isa ♡</div>
+               </div>
+            </div> <!--Cierra la zona visual de la portada. -->
+        </section> <!-- Cierra la sección principal. -->
+
+
+
+
+        <section class="calendar-section canva-section" id="calendario" aria-labelledby="calendar-title"> <!-- Sección que contiene el calendario de Adviento. -->
+            <div class="calendar-inner"> <!-- Contenedor interno que agrupa los elementos del calendario. -->
+                <div class="calendar-top"> <!-- Parte superior del calendario: título, descripción y fotografía. -->
+                    <div> <!-- Contenedor de los textos de presentación del calendario. -->
+                        <p class="section-kicker canva-text">✧ Diciembre se llena de magia ✧</p> <!-- Frase decorativa que introduce la sección. -->
+                        <h2 id="calendar-title">Tu calendario <em>especial</em></h2> <!-- Título de la sección del calendario. -->
+                        <p id="calendar-description" class="canva-text">Una sorpresita detrás de cada puerta. Toca un número para descubrir qué florece hoy. 💗</p> <!-- Descripción del funcionamiento del calendario. -->
+                    </div> <!-- Cierra el contenedor de textos. -->
+                   
+                </div> <!-- Cierra la parte superior del calendario. -->
+                <div id="calendar-grid" class="calendar-grid" aria-label="24 días del calendario de Adviento"></div> <!-- Contenedor vacío donde JavaScript genera las 24 puertas del calendario. -->
+                <p class="calendar-foot canva-text">Hecho con brillo, amor y un poquito de magia navideña ✨</p> <!-- Frase decorativa que aparece al final de la sección. -->
+            </div> <!-- Cierra el contenedor interno del calendario. -->
+        </section> <!-- Cierra la sección del calendario. -->
+    </main> <!-- Cierra el contenido principal de la página. -->
+
+
+<footer class="site-footer canva-footer">· ♡ UN RINCONCITO HECHO CON CARIÑO ENTRE FANS PARA FANS ♡ · </footer> <!-- Pie de página del sitio. -->
+<div id="modal-backdrop" class="modal-backdrop" aria-hidden="true"> <!-- Fondo que cubre la página cuando se abre la ventana emergente. -->
+    <div class="modal canva-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title"> <!-- Ventana emergente que muestra la información de cada actividad. -->
+        <button id="modal-close" class="modal-close canva-button" type="button" aria-label="Cerrar ventana"> <!-- Botón para cerrar la ventana emergente. -->
+            <i data-lucide="x" aria-hidden="true"></i> <!-- Icono de cierre generado por Lucide. -->
+        </button> <!-- Cierra el botón de cierre. -->
+        <div id="modal-icon" class="modal-icon" aria-hidden="true">🎀</div> <!-- Icono decorativo de la actividad. -->
+        <p id="modal-kicker" class="modal-kicker canva-text"></p> <!-- Texto introductorio de la actividad; JavaScript puede introducir su contenido. -->
+        <h3 id="modal-title"></h3> <!-- Título de la actividad; JavaScript puede introducir su contenido. -->
+        <div id="modal-image-wrap" class="modal-image-wrap" hidden> <!-- Contenedor de la imagen de la actividad; inicialmente está oculto. -->
+            <img id="day-image" class="day-image canva-image" alt="" loading="lazy"> <!-- Imagen correspondiente a la actividad seleccionada. -->
+        </div> <!-- Cierra el contenedor de la imagen. -->
+        <div id="preview-art" class="preview-art canva-card" hidden> <!-- Área de vista previa decorativa; inicialmente está oculta. -->
+            <div> <!-- Contenedor de los elementos de la vista previa. -->
+                <span id="preview-symbol" aria-hidden="true">🎁</span> <!-- Símbolo decorativo de la vista previa. -->
+                <small id="preview-caption">Vista previa de la sorpresa</small> <!-- Texto que describe la vista previa. -->
+            </div> <!-- Cierra el contenedor de la vista previa. -->
+        </div> <!-- Cierra el área de vista previa. -->
+        
+        <p id="modal-message" class="modal-message canva-text"></p> <!-- Mensaje descriptivo de la actividad. -->
+<div id="modal-links" class="modal-links"></div>
+
+<!-- Galería de fondos y separadores -->
+<div id="fondos-galeria" class="fondos-galeria" hidden></div>
+
+<!-- Galería exclusiva de tarjetas navideñas -->
+<div id="tarjetas-galeria" class="fondos-galeria" hidden></div>       <p id="modal-empty" class="modal-empty canva-text" hidden>Este espacio de diseño está listo para recibir imágenes, instrucciones y recursos. ♡</p> <!-- Mensaje que se muestra cuando todavía no hay recursos disponibles. -->
+      
+    </div> <!-- Cierra la ventana emergente. -->
+</div> <!-- Cierra el fondo de la ventana emergente. -->
+
+<!-- ==========================================
+     PLANTILLA DEL ROMPECABEZAS ISAFLOWERS
+========================================== -->
+
+<template id="plantilla-rompecabezas-isa">
+
+    <section class="rompecabezas-isa">
+
+        <div class="rompecabezas-encabezado">
+            <h3>Rompecabezas navideño</h3>
+            <p>¡Desliza las piezas y descubre la imagen! ♡</p>
+        </div>
+
+        <div
+            id="tablero-rompecabezas-isa"
+            class="tablero-rompecabezas-isa"
+            aria-label="Rompecabezas de ocho piezas"
+        ></div>
+
+        <p class="instruccion-rompecabezas-isa">
+            ☝️ Mantén presionada una pieza y deslízala
+            hacia el espacio vacío.
+        </p>
+
+        <p
+            id="estado-rompecabezas-isa"
+            class="estado-rompecabezas-isa"
+            aria-live="polite"
+        >
+            ¡Tú puedes completar la imagen!
+        </p>
+
+        <div class="controles-rompecabezas-isa">
+
+            <button
+                type="button"
+                id="mezclar-rompecabezas-isa"
+                class="boton-rompecabezas-isa"
+            >
+                🔀 Mezclar
+            </button>
+
+            <button
+                type="button"
+                id="reiniciar-rompecabezas-isa"
+                class="boton-rompecabezas-isa boton-secundario-rompecabezas"
+            >
+                ↻ Reiniciar
+            </button>
+
+        </div>
+
+    </section>
+
+</template>
+
+<!-- ==========================================
+     PLANTILLA DESCUBRE EL MENSAJE
+========================================== -->
+
+<template id="plantilla-descubre-mensaje">
+
+    
+<section id="juego-descubre-mensaje" class="descubre-mensaje">
+
+    <div class="dm-encabezado">
+        <h2>Descubre el mensaje 🔐</h2>
+        <p>
+            Cada símbolo representa una letra.
+            Usa la clave para descubrir la frase secreta.
+        </p>
+    </div>
+
+    <div class="dm-contador">
+        Partidas de hoy:
+        <span id="dm-partidas">0</span> / 3
+    </div>
+
+    <div id="dm-inicio" class="dm-inicio">
+        <p>¿Listx para descubrir el mensaje?</p>
+        <button id="dm-comenzar" type="button">
+            Comenzar partida
+        </button>
+    </div>
+
+    <div id="dm-juego" hidden>
+
+        <div class="dm-clave">
+            <h3>Clave de símbolos</h3>
+            <p>Busca cada símbolo y descubre qué letra representa.</p>
+            <div id="dm-tabla-clave" class="dm-tabla-clave"></div>
+        </div>
+
+        <div class="dm-frase">
+            <h3>Mensaje secreto</h3>
+            <div id="dm-palabras" class="dm-palabras"></div>
+        </div>
+
+        <div class="dm-acciones">
+            <button id="dm-comprobar" type="button">
+                Comprobar mensaje
+            </button>
+
+            <button id="dm-nueva" type="button" hidden>
+                Nueva partida
+            </button>
+        </div>
+
+        <p id="dm-feedback" class="dm-feedback" aria-live="polite"></p>
+
+    </div>
+
+
+
+</section>
+
+
+</template>
+
+</body> <!-- Cierra el cuerpo del documento. -->
+</html> <!-- Cierra el documento HTML. -->
+
